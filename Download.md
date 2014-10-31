@@ -1,5 +1,5 @@
 You can download Felix from GitHub directly.
-
+***
 Alternatively, you can also use pre-build RPM for Linux distributions. Point your Yast or zypper to
 
 http://anorien.csc.warwick.ac.uk/mirrors/OBS/warwick.ac.uk:/Physics:/Felix/
