@@ -1,4 +1,4 @@
-You can of course download Felix from GitHub directly.
+You can of course download Felix' source from GitHub directly.
 ***
 Alternatively, you can also use pre-build RPM for Linux distributions. Point your Yast or zypper to
 
