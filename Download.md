@@ -61,3 +61,23 @@ aquarius>felixsim
 FelixSim(           0 ) Entering BlochLoop()
 aquarius>
 ```
+Similarly, for a parallel startup, type
+```
+aquarius>mpirun -n 4 felixsim
+ --------------------------------------------------------------
+ FelixSim: Version 1.9, Build 1.0
+           Date Thu, 13 Nov 2014, 10:06:0
+           Status alpha, Author RAR
+           on rank=            0  of            4  in total.
+ --------------------------------------------------------------
+ Input()
+.
+.
+.
+ FelixSim(           0 ) Entering BlochLoop()
+ FelixSim(           1 ) Version 1.9, Build 1.0        , used time=           0 hrs            0 mins            0 Seconds
+ FelixSim(           2 ) Version 1.9, Build 1.0        , used time=           0 hrs            0 mins            0 Seconds
+ FelixSim(           3 ) Version 1.9, Build 1.0        , used time=           0 hrs            0 mins            0 Seconds
+aquarius>
+```
+where we have used 4 processors.
