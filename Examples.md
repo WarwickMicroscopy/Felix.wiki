@@ -1,5 +1,13 @@
 We provide three test examples with the distribution of Felix:
 
-1. Si
-2. GaAs
-3. NaBiTiO3
+##Si##
+
+![felixsim example: Si](http://www2.warwick.ac.uk/fac/sci/physics/research/theory/research/disqs/projects/si-t01000-p00539-sampleimage-highq.jpg)
+
+##GaAs##
+
+![felixsim example: GaAs](http://www2.warwick.ac.uk/fac/sci/physics/research/theory/research/disqs/projects/gaas-t01000-p00539-sampleimage-highq.jpg)
+
+##NaBiTiO3##
+
+![felixsim example: NaBiTiO3](http://www2.warwick.ac.uk/fac/sci/physics/research/theory/research/disqs/projects/nabitio3-t01000-p01169-sampleimage-highq.jpg)
