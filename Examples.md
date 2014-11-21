@@ -8,8 +8,12 @@ The following output is produced from the input file [felix.inp](https://github.
 
 ##GaAs##
 
+The following output is produced from the input file [felix.inp](https://github.com/RudoRoemer/Felix/blob/master/samples/GaAs/felix.inp).
+
 ![felixsim example: GaAs](http://www2.warwick.ac.uk/fac/sci/physics/research/theory/research/disqs/projects/gaas-t01000-p00539-sampleimage-highq.jpg)
 
 ##NaBiTiO3##
+
+The following output is produced from the input file [felix.inp](https://github.com/RudoRoemer/Felix/blob/master/samples/NaBiTiO3/felix.inp).
 
 ![felixsim example: NaBiTiO3](http://www2.warwick.ac.uk/fac/sci/physics/research/theory/research/disqs/projects/nabitio3-t01000-p01169-sampleimage-highq.jpg)
