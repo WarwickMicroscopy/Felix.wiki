@@ -2,6 +2,8 @@ We provide three test examples with the distribution of Felix:
 
 ##Si##
 
+The following output is produced from the input file [felix.inp](https://github.com/RudoRoemer/Felix/blob/master/samples/Si/felix.inp).
+
 ![felixsim example: Si](http://www2.warwick.ac.uk/fac/sci/physics/research/theory/research/disqs/projects/si-t01000-p00539-sampleimage-highq.jpg)
 
 ##GaAs##
