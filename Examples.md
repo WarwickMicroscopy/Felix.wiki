@@ -1,4 +1,8 @@
 We provide three test examples with the distribution of Felix:
+```
+> felixsim
+>
+```
 
 ##Si##
 
