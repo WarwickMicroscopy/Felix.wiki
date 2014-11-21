@@ -1,7 +1,7 @@
-We provide three test examples with the distribution of Felix:
+We provide three test examples with the distribution of Felix, see . You can run them and then convert the binary output images into  a JPEG using the Linux/Unix convert routine.
 ```
 > felixsim
->
+> convert -size 539x539 -depth 64 -define quantum:format=floating-point -define quantum:scale=65535.0 -endian lsb GRAY:F-WI-M-T01000-P00539-sampleoutput-highq.bin F-WI-M-T01000-P00539-sampleoutput-highq.jpg
 ```
 
 ##Si##
