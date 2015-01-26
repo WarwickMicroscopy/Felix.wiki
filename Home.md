@@ -2,5 +2,5 @@
 
 There is not yet much to see here, but you can
 
-* try the *Download* page to find out how to get the code.
+* try the [**Download**] page to find out how to get the code.
 * read the *Quick User Guide* to learn how to run the code
