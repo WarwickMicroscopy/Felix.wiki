@@ -1,4 +1,4 @@
-_Felix_ is a Bloch wave simulation code, specifically for D-LACBED diffraction patterns. Written and compiled using FORTRAN 95.
+_Felix_ is a Bloch wave simulation code, specifically for D-LACBED diffraction patterns. Written and compiled using Fortran 95.
 
 ##Installation and Compilation
 
