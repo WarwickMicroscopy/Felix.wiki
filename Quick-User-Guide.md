@@ -36,7 +36,7 @@ Controls the amount of information printed to the screen (or log file) during th
 3 - 2nd level of info: additional information is printed  
 10 - Final level of info: All information is printed to the screen  
 
-_Developers note: Some messages have been printed to aid with debugging. To access the debug messaging mode, simply add 100 to the **IWriteFLAG** (i.e. 1st level of printing in debug mode would be 102). More output allows for easier debugging, but will slow the execution._
+_Developers note: Some messages have been printed to aid with debugging. To access the debug messaging mode, simply add 100 to the **IWriteFLAG** (i.e. 1st level of info in debug mode would be 102). More output allows for easier debugging, but will slow the execution._
 
 **IImageFLAG**  
 Determines the type(s) of output images to be produced by _Felix_.
