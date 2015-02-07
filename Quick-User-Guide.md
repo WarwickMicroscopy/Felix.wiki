@@ -66,7 +66,7 @@ Select binary or text output files. Binary files are smaller and faster to read/
 0 - Binary  
 1 – Text  
 
-**IScatteringFactorMethod**  
+**IScatteringFactorMethodFLAG**  
 Determines method by which to calculate potentials. Kirkland, option zero, is recommended.
 
 0 - Kirkands Method (103 elements)  
