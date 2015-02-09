@@ -146,8 +146,8 @@ _N.B. As the material complexity increases (size of the unit cell/number of refl
 
 |IMinReflectionPool	|IMinStrongBeams	|Time (s)|	Quality of pattern|
 |---|---|---|---|
-10 -50|	7-20|	Under 1 minute (Usually Seconds)|	Poor – usually to check correct position of diffraction spots
-50 -150|	20-50	|Under 10 minutes|	Okay – Produces nice pictures. Still not great for quantitative analysis
+10 - 50|	7 - 20|	Under 1 minute (Usually Seconds)|	Poor – usually to check correct position of diffraction spots
+50 - 150|	20 - 50	|Under 10 minutes|	Okay – Produces nice pictures. Still not great for quantitative analysis
 150 – 500†|	50 – 125|	Under 30 minutes|	Produces high quality data, can be used to discern various symmetries of the material
 
 †*For a material of serious complexity, a very high quality dataset requires up to 1000 IMinReflectionPool & up to 300 IMinStrongBeams – this may take hours.*
