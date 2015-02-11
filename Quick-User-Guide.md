@@ -66,22 +66,12 @@ Select binary or text output files. Binary files are smaller and faster to read/
 0 - Binary  
 1 – Text  
 
-**IScatteringFactorMethodFLAG**  
+**IScatterFactorMethodFLAG**  
 Determines method by which to calculate potentials. Kirkland, option zero, is recommended.
 
 0 - Kirkands Method (103 elements)  
 1 - Peng (98 elements)  
 2 - Doyle and Turner (68 elements)  
-
-**IZolzFLAG**  
-Choose to limit the simulation to the zeroth order laue zone.
-
-0 - No (Includes HOLZ, slower)  
-1 - Yes (ZOLZ only, faster)  
-
-_N.B.  **IZolzFLAG** is also dependent on the number of reflections (you need a high enough setting of **IReflectOut** to ‘reach’ the HOLZ). In most cases (i.e. in most analysis), the user shouldn't require HOLZ._
-
-
 
 **ICentralBeamFLAG**  
 *Not yet implemented – please select 1*
@@ -99,6 +89,14 @@ Neither setting affects the physics of the simulation. The square beam simplifie
 0 - Circular  
 1 - Square  
 
+**IZolzFLAG**  
+Choose to limit the simulation to the zeroth order laue zone.
+
+0 - No (Includes HOLZ, slower)  
+1 - Yes (ZOLZ only, faster)  
+
+_N.B.  **IZolzFLAG** is also dependent on the number of reflections (you need a high enough setting of **IReflectOut** to ‘reach’ the HOLZ). In most cases (i.e. in most analysis), the user shouldn't require HOLZ._
+
 **IAbsorbFLAG**  
 Choose to include absorption in the simulation.
 
@@ -115,7 +113,7 @@ Choose to use anisotropic Debye-Waller factors (if available).
 0 - No  
 1 - Yes  
 
-**IBeamConvergence**  
+**IBeamConvergenceFLAG**  
 *Not Yet Implemented*
 
 **IPseudoCubicFLAG**  
