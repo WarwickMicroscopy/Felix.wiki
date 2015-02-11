@@ -114,7 +114,7 @@ Choose to use anisotropic Debye-Waller factors (if available).
 1 - Yes  
 
 **IBeamConvergenceFLAG**  
-*Not Yet Implemented*
+*Not Yet Implemented, please set as 1*
 
 **IPseudoCubicFLAG**  
 Indicates whether the given directions are expressed in Pseudocubic or Orthorhombic notation.
