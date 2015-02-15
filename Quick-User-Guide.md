@@ -100,7 +100,7 @@ _N.B.  **IZolzFLAG** is also dependent on the number of reflections (you need a 
 **IAbsorbFLAG**  
 Choose to include absorption in the simulation.
 
-*Currently, only the proportional model is available.*
+*Currently, only the proportional model is available (or none).*
 
 0 - None  
 1 - Proportional Model  
@@ -296,6 +296,6 @@ i.e.
 _Felix_ outputs a binary image file (montage/individual reflections/amplitude and phase combination) in the working directory (for samples, it is the same directory as the input files). Reflections and amplitude images will be stored in their own directory (which is created in the working directory)  Instructions on how to convert .bin files to an image can be found on the [**Examples**](https://github.com/RudoRoemer/Felix/wiki/Examples) page.
 
 ##References
-1. _Kirkland, E. J. (1998). Advanced Computing in Electron Microscopy. New York: Springer._  
+1. _Kirkland, E. J., Advanced Computing in Electron Microscopy, New York: Springer, (1998)._  
 2. _Peng, L.-M., Ren, G., Dudarev, S. L. & Whelan, M. J. ActaCryst. A52, 257–276 (1996)._  
 3. _Doyle, P. A. & Turner, P. S. Acta Cryst. A24, 390–397, (1968)._
