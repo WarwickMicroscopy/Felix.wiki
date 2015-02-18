@@ -107,7 +107,7 @@ Choose to include absorption in the simulation.
 2 - Einstein Model (Perturbative approach)  
 3 - Einstein Model (Exact Approach)  
 
-**IAnisotropicDebyeWallerFLAG**  
+**IAnisoDebyeWallerFLAG**  
 Choose to use anisotropic Debye-Waller factors (if available).
 
 0 - No  
