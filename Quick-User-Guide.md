@@ -95,8 +95,6 @@ Choose to limit the simulation to the zeroth order laue zone.
 0 - No (Includes HOLZ, slower)  
 1 - Yes (ZOLZ only, faster)  
 
-_N.B.  **IZolzFLAG** is also dependent on the number of reflections (you need a high enough setting of **IReflectOut** to ‘reach’ the HOLZ). In most cases (i.e. in most analysis), the user shouldn't require HOLZ._
-
 **IAbsorbFLAG**  
 Choose to include absorption in the simulation.
 
