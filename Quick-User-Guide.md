@@ -111,9 +111,6 @@ Choose to use anisotropic Debye-Waller factors (if available).
 0 - No  
 1 - Yes  
 
-**IBeamConvergenceFLAG**  
-*Not Yet Implemented, please set as 1*
-
 **IPseudoCubicFLAG**  
 Indicates whether the given directions are expressed in Pseudocubic or Orthorhombic notation.
 
@@ -156,9 +153,6 @@ Maximum weak beam perturbation strength before the beam is considered strong.
 
 **RBSPmax**  
 Maximum weak beam perturbation of a prior weak beam.
-
-**RConvergenceTolerance (%)**  
-_Not yet implemented._
 	       
 
 **RDebyeWallerConstant**  
@@ -174,34 +168,16 @@ Defines the outer convergence angle of the beam (in units of half the minimum g-
 **RInnerConvergenceAngle**  
 Defines the inner convergence angle of the beam (same units as outer convergence angle). For most/all simulations it should be set to zero. This parameter cuts out the central convergence angle of the beam (creating a ‘doughnut’ shaped convergent incident beam). This has the effect of cutting out the central portion of the each D-LACBED reflection.
 
-**IIncidentBeamDirectionX**\*  
-X Component of the incident beam direction (Zone axis) expressed in the crystal reference frame in real space.
+**IIncidentBeamDirection**\*  
+Incident beam direction (Zone axis) expressed in the crystal reference frame in real space.
 
-**IIncidentBeamDirectionY**\*  
-Y Component of the incident beam direction (Zone axis) expressed in the crystal reference frame in real space.
-
-**IIncidentBeamDirectionZ**\*  
-Z Component of the incident beam direction (Zone axis) expressed in the crystal reference frame in real space.
-
-**IXDirectionX**†  
-X component of the chosen X-axis expressed in the crystal reference frame in reciprocal space
-
-**IXDirectionY**†  
-Y component of the chosen X-axis expressed in the crystal reference frame in reciprocal space
-
-**IXDirectionZ**†  
-Z component of the chosen X-axis expressed in the crystal reference frame in reciprocal space
+**IXDirection**†  
+Chosen X-axis expressed in the crystal reference frame in reciprocal space
 
 † _N.B. If  **IXDirectionFLAG** is set to zero, the above will be disregarded. The x-axis will be defined by the shortest g-vector._
 
-**INormalDirectionX**\*  
-X component of the plane normal to the surface of crystal in real space
-
-**INormalDirectionY**\*  
-Y component of the plane normal to the surface of crystal in real space
-
-**INormalDirectionZ**\*   
-Z component of the plane normal to the surface of crystal in real space
+**INormalDirection**\*  
+Plane normal to the surface of crystal in real space
 
 *N.B. Most of the time, the normal direction will be the same as the incident beam direction*
 
@@ -281,8 +257,6 @@ The filename has to be called felix.hkl, and placed in the working directory (in
 
 The format is three coordinate numbers, all separated by a line, within square brackets:
 i.e.
-
-
 
     [1,0,0]  
     [2,1,0]  
