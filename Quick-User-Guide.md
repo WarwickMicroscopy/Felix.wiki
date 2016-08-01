@@ -47,24 +47,6 @@ Determines the type(s) of output images to be produced by _Felix_.
 
 Any combination (in any order) of up to three of these options can be specified to suit the user’s requirements. For example: `IImageFLAG                = 012` will output all three types of images. 
 
-**IOutputFLAG**  
-Determines the amount of calculated variables which will be saved during the simulation.
-
-*Not implemented yet, please select 0*
-
-0 - Nothing is saved (Fastest)  
-1 - Ug Matrix will be saved in binary format  
-2 - Eigenspectra is saved in binary format  
-3 - Wavefunctions are saved in binary format  
-
-Any combination (in any order) of up to three of these options can be specified to suit the user’s requirements. See IImageFLAG example for format
-
-**IBinorTextFLAG**  
-Select binary or text output files. Binary files are smaller and faster to read/write. Text files on the other hand are easier to import into other programs (for later use).
-
-*Text Flag not implemented yet*  
-0 - Binary  
-1 – Text  
 
 **IScatterFactorMethodFLAG**  
 Determines method by which to calculate potentials. Kirkland, option zero, is recommended.
@@ -110,14 +92,6 @@ Choose to use anisotropic Debye-Waller factors (if available).
 
 0 - No  
 1 - Yes  
-
-**IPseudoCubicFLAG**  
-Indicates whether the given directions are expressed in Pseudocubic or Orthorhombic notation.
-
-*Pseudocubic coordinates not yet implemented, please select 0.*
-
-0 - Orthorhomnic  
-1 – PseudoCubic  
 
 **IXDirectionFLAG**  
 If set to zero, _Felix_ will ignore any specified X Direction (**IXDirectionX/Y/Z**). It will then take the shortest g-vector as the X direction.
@@ -199,14 +173,6 @@ The number of the reflections to be included in the final image(s)
 
 **_The remaining parameters apply to FelixRefine only_**
 
-**IImageOutputFLAG**  
-Choose whether _FelixRefine_ will output images at the conclusion of the refinement
-
-0 - No  
-1 - Yes  
-
-**IDevFLAG**  
-*Unused, awaiting removal*
 
 **IRefineModeFLAG**  
 Choose the refinement variable(s)
