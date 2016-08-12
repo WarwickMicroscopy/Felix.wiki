@@ -55,27 +55,24 @@ Determines method by which to calculate potentials. Kirkland, option zero, is re
 1 - Peng (98 elements)  
 2 - Doyle and Turner (68 elements)  
 
-**ICentralBeamFLAG**  
-*Not yet implemented – please select 1*
-
 Exclude the [000] beam from the final image(s). This improves the relative intensity
 
 0 - No central beam  
 1 - Central beam included  
 
 **IMaskFLAG**  
-Choose either a circular or square input beam. 
+Choose either a circular or square incident beam. 
 
 Neither setting affects the physics of the simulation. The square beam simplifies the computation, although there is no discernible slow down with the circular beam. It is recommended the user selects the circular beam.
 
 0 - Circular  
 1 - Square  
 
-**IZolzFLAG**  
+**IHolzFLAG**  
 Choose to limit the simulation to the zeroth order laue zone.
 
-0 - No (Includes HOLZ, slower)  
-1 - Yes (ZOLZ only, faster)  
+0 - No (ZOLZ only, faster)  
+1 - Yes (Includes HOLZ, slower)  
 
 **IAbsorbFLAG**  
 Choose to include absorption in the simulation.
@@ -83,21 +80,13 @@ Choose to include absorption in the simulation.
 *Currently, only the proportional model is available (or none).*
 
 0 - None  
-1 - Proportional Model  
-2 - Einstein Model (Perturbative approach)  
-3 - Einstein Model (Exact Approach)  
+1 - Proportional Model   
 
 **IAnisoDebyeWallerFLAG**  
 Choose to use anisotropic Debye-Waller factors (if available).
 
 0 - No  
 1 - Yes  
-
-**IXDirectionFLAG**  
-If set to zero, _Felix_ will ignore any specified X Direction (**IXDirectionX/Y/Z**). It will then take the shortest g-vector as the X direction.
-
-0 - Ignore X Direction  
-1 - Use X Direction  
 
 **IPixelCount**  
 Pixel Radius of images, simulation scales as the square of this number but primary parallelisation is over pixels (i.e. more pixels, more cores can be used effectively). 64 is good for images, 128+ is better for quantitative analysis.
@@ -136,19 +125,14 @@ Note: this is the B factor not U
 **RAbsorptionPer**  
 Defines the percentage of absorption applied to the potentials when using the proportional model, this value will be used for all atomic species.
 
-**ROuterConvergenceAngle**\*  
-Defines the outer convergence angle of the beam (in units of half the minimum g-vector magnitude).  At a value of 1, all beams will touch at their edges. Values greater than 1 will (experimentally) cause beams to overlap. In the simulation, this will not occur.
-
-**RInnerConvergenceAngle**  
-Defines the inner convergence angle of the beam (same units as outer convergence angle). For most/all simulations it should be set to zero. This parameter cuts out the central convergence angle of the beam (creating a ‘doughnut’ shaped convergent incident beam). This has the effect of cutting out the central portion of the each D-LACBED reflection.
+**RConvergenceAngle**\*  
+Defines the convergence angle of the beam (in units of half the minimum g-vector magnitude).  At a value of 1, all beams will touch at their edges. Values greater than 1 will (experimentally) cause beams to overlap. In the simulation, this will not occur.
 
 **IIncidentBeamDirection**\*  
 Incident beam direction (Zone axis) expressed in the crystal reference frame in real space.
 
-**IXDirection**†  
+**IXDirection**
 Chosen X-axis expressed in the crystal reference frame in reciprocal space
-
-† _N.B. If  **IXDirectionFLAG** is set to zero, the above will be disregarded. The x-axis will be defined by the shortest g-vector._
 
 **INormalDirection**\*  
 Plane normal to the surface of crystal in real space
@@ -172,14 +156,6 @@ The number of the reflections to be included in the final image(s)
 
 
 **_The remaining parameters apply to FelixRefine only_**
-
-
-**IRefineModeFLAG**  
-Choose the refinement variable(s)
-
-0 - Refine Debye-Waller Factor  
-1 - Refine Structure Factors (UGs)  
-2 - Refine Thickness  
 
 
 
