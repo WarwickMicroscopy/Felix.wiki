@@ -168,7 +168,7 @@ E - Anisotropic Debye-Waller factors
 F - Lattice lengths   
 G - Lattice angles  
 H - Convergence angle  
-I - Absorption  
+I -  Absorption  
 J - Accelerating voltage  
 K - Scale factor  
 L - Structure factors by the bisection method  
