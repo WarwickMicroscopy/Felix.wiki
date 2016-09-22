@@ -158,7 +158,7 @@ The number of the reflections to be included in the final image(s)
 **_The remaining parameters apply to FelixRefine only_**
 
 **IRefineModeFLAG**
-Variables to Refine. There are currently 12 options to Refine:†
+Variables to Refine. There are currently 12 options to Refine:
 
 'A' - Structure Factors using the simplex method
 'B' - Atomic coordinates
@@ -176,8 +176,6 @@ Variables to Refine. There are currently 12 options to Refine:†
 And one simulation mode
 
 'S' - Felixsim
-
-† 
 
 ***
 ###felix.cif
