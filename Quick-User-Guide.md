@@ -157,7 +157,27 @@ The number of the reflections to be included in the final image(s)
 
 **_The remaining parameters apply to FelixRefine only_**
 
+**IRefineModeFLAG**
+Variables to Refine. There are currently 12 options to Refine:†
 
+'A' - Structure Factors using the simplex method
+'B' - Atomic coordinates
+'C' - Occupancies
+'D' - Isotropic Debye-Waller factors
+'E' - Anisotropic Debye-Waller factors 
+'F' - Lattice lengths
+'G' - Lattice angles
+'H' - Convergence angle
+'I' - Absorption
+'J' - Accelerating voltage
+'K' - Scale factor
+'L' - Structure factors by the bisection method
+
+And one simulation mode
+
+'S' - Felixsim
+
+† 
 
 ***
 ###felix.cif
@@ -172,24 +192,7 @@ Three sample files under the folder: /Felix/samples are provided. These are the 
 
 They were taken from: http://cds.rsc.org/   (Under the ICSD)
 ***  
-###felix.sca
-  
-This contains the scattering factors, of which _Felix_ uses to calculate the Structure Factors. The User has a choice of three methods:
 
-1.	Kirkland (_1_)  
-2.	Doyle & Turner (_2_)   
-3.	Peng (_3_)  
-
-The suggested (and most recent) scattering factor method is Kirkland. All three will work, with a limited effect on the final diffraction pattern.
-
-*N.B. _Felix_ will soon be updated with the most recent scattering factors*
-
-It is NOT recommended the user defines, or changes the .sca file, unless they have the required expertise and have thoroughly read the section on **Read Sca File**†.
-
-† To be uploaded soon
-
-
-***
 ###felix.hkl (Optional Input file)
 
 
