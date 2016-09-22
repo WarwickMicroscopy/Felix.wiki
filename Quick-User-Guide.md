@@ -160,22 +160,22 @@ The number of the reflections to be included in the final image(s)
 **IRefineModeFLAG**  
 Variables to Refine. There are currently 12 options to Refine:  
 
-'A' - Structure Factors using the simplex method  
-'B' - Atomic coordinates  
-'C' - Occupancies  
-'D' - Isotropic Debye-Waller factors  
-'E' - Anisotropic Debye-Waller factors   
-'F' - Lattice lengths   
-'G' - Lattice angles  
-'H' - Convergence angle  
-'I' - Absorption  
-'J' - Accelerating voltage  
-'K' - Scale factor  
-'L' - Structure factors by the bisection method  
+A - Structure Factors using the simplex method  
+B - Atomic coordinates  
+C - Occupancies  
+D - Isotropic Debye-Waller factors  
+E - Anisotropic Debye-Waller factors   
+F - Lattice lengths   
+G - Lattice angles  
+H - Convergence angle  
+I - Absorption  
+J - Accelerating voltage  
+K - Scale factor  
+L - Structure factors by the bisection method  
 
-And one simulation mode  
+And one simulation mode:  
 
-'S' - Felixsim  
+S - Felixsim  
 
 ***
 ###felix.cif
