@@ -177,7 +177,7 @@ And one simulation mode:
 
 S - Felixsim  
 
-**IWeightingFLAG**
+**IWeightingFLAG**  
 Order g-vectors significance according to the following:  
 
 0 - Uniform weighting  
