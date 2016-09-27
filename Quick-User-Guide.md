@@ -158,7 +158,7 @@ The number of the reflections to be included in the final image(s)
 **_The remaining parameters apply to FelixRefine only_**
 
 **IRefineModeFLAG**  
-Variables to Refine. There are currently 12 options to Refine:  
+Variables to refine. There are currently 12 options:  
 
 A - Structure factors using the simplex method  
 B - Atomic coordinates  
@@ -178,6 +178,14 @@ And one simulation mode:
 S - Felixsim  
 
 **IWeightingFLAG**
+Order g-vectors significance according to the following:  
+
+0 - Uniform weighting  
+
+1 - Smaller g's more significant  
+
+2 - Larger g-vectors more important  
+
 
  
 ***
