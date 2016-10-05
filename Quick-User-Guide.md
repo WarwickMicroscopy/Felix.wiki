@@ -182,9 +182,9 @@ Order g-vectors significance according to the following:
 
 0 - Uniform weighting  
 
-1 - Smaller g's more significant  
+1 - Smaller g-vectors more significant  
 
-2 - Larger g-vectors more important  
+2 - Larger g-vectors more significant  
 
 
  
