@@ -186,8 +186,42 @@ Order g-vectors significance according to the following:
 
 2 - Larger g-vectors more significant  
 
+**IContinueFLAG**  
+Choose to continue a previous incomplete refinement  
 
- 
+0 - New refinement  
+
+1 - Continue previous refinement
+
+**ICorrelationFLAG**   
+Experimental to simulated image fit method:  
+
+0 - Phase Correlation  
+
+1 - Residual sum of squares (non-functional)
+
+2 - Normalised cross correlation
+
+3 - Masked cross-correlation  
+
+**IImageProcessingFLAG**
+Apply one of the following operations before correlating the experimental-simulation image set:
+
+1 - Square root all pixels  
+
+2 - Natural logarithm of all pixels  
+
+**RBlurRadius**  
+Radius of applied gaussian blur to simulated image set:  
+
+**INoofUgs**\*  
+Number of structure factors to change during each refinement iteration  
+
+**IAtomicSites**
+
+
+\* Structure
+
 ***
 ###felix.cif
 
