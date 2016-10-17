@@ -14,7 +14,7 @@ For more information see the [**Download**](https://github.com/RudoRoemer/Felix/
   
 ##Input files
 
-_Felix_ requires three separate input files and one optional input file:
+_Felix_ requires two separate input files and one optional input file:
   
 ###felix.inp  
 _**Only file required to be manually changed**_
@@ -173,7 +173,7 @@ J - Accelerating voltage
 K - Scale factor  
 L - Structure factors by the bisection method  
 
-And one simulation mode:  
+And one simulation option:  
 
 S - Felixsim  
 
@@ -217,15 +217,22 @@ Radius of applied gaussian blur to simulated image set:
 **INoofUgs**\*  
 Number of structure factors to change during each refinement iteration  
 
-**IAtomicSites**
+**IAtomicSites**  
 
+**IPrint**  
+Felix will output data every 'IPrint' iterations
 
-\* Structure
+**RSimplexLengthScale**  
+Initial vertex length of the simplex in parameter space  
+
+**RExitCriteria**  
+Quit value: Defines the simplex size where the experimental and simulated images match  
+
 
 ***
 ###felix.cif
 
-In order to run a diffraction pattern simulation, or refinement, a crystallographic information file (CIF) is required. This provides _Felix_ with the required structural information of the crystal in question.
+In order to run a diffraction pattern simulation or refinement, a crystallographic information file (CIF) is required. This provides _Felix_ with the required structural information of the crystal in question.
 
 Unfortunately, CIF files have no strictly agreed standard. Many of the problems encountered in the output images are caused by a CIF file written outside the general standard _Felix_ expects.  As explained in the Read CIF File section, measures have been taken to negate the effects of a wide range of CIF file formats. It is still on the other hand, the root problem of most simulation difficulties.
 
@@ -236,10 +243,8 @@ Three sample files under the folder: /Felix/samples are provided. These are the 
 They were taken from: http://cds.rsc.org/   (Under the ICSD)
 ***  
 
-###felix.hkl (Optional Input file)
-
-
-Occasionally, the user may want to look at a certain reflection(s) output by _Felix_. This file provides the means to do so. _FelixSim_ will run perfectly without the existence of this file. It is therefore not provided. If the user requires it, an example is given below:
+###felix.hkl (Refine:Required, Sim:Optional Input file)
+In refine mode the user will need to define the reflection(s) output by _Felix_ according to the number of experimental images. This file provides the means to do so. Sim mode will run perfectly without the files existence. It is therefore not provided. If the user requires it for refine mode, an example is given below:
 
 The filename has to be called felix.hkl, and placed in the working directory (in the /samples/Si, samples/GaAs etc. directory when using one of the sample materials)
 
@@ -249,6 +254,10 @@ i.e.
     [1,0,0]  
     [2,1,0]  
     [0,0,1]	 
+
+***
+##Experimental Images
+
 
 ***
 ##Output
