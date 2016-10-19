@@ -1,16 +1,12 @@
-_Felix_ is a Bloch wave simulation code, specifically for D-LACBED diffraction patterns. Written and compiled using Fortran 95.
+_Felix_ is a Bloch wave simulation/refinement code, specifically for D-LACBED diffraction patterns. Written and compiled using Fortran 95.
 
 ##Installation and Compilation
 
-Code freely available to download from:
+* Freely available to download from [Github](https://github.com/RudoRoemer/Felix) or [Linux](http://anorien.csc.warwick.ac.uk/mirrors/OBS/warwick.ac.uk:/Physics:/Felix/)
 
-Github: https://github.com/RudoRoemer/Felix  
-Linux: http://anorien.csc.warwick.ac.uk/mirrors/OBS/warwick.ac.uk:/Physics:/Felix/
+* [LAPACK](http://www.netlib.org/lapack/) & [FFTW3](http://www.fftw.org/) libraries required.
 
-_Felix_ requires the use of LAPACK & FFTW3 libraries
-
-For more information see the [**Download**](https://github.com/RudoRoemer/Felix/wiki/Download) page
-
+* For more information see the [**Download**](https://github.com/RudoRoemer/Felix/wiki/Download) page
   
 ##Input files
 
@@ -21,9 +17,9 @@ _**Only file required to be manually changed**_
 
 This is the main input file. All possible user controlled parameters are initiated here through a 'FLAG' and value system.
 	
-The format must be the same as the sample input files [(e.g. /Felix/samples/Si)] (https://github.com/RudoRoemer/Felix/tree/master/samples/Si). The simplest way to construct an input file is to simply run _Felix_ without felix.inp in the working directory. _Felix_ will print a sample one out for you to the screen (in the format required).
+The format must be the same as the [sample input file](https://github.com/RudoRoemer/Felix/blob/master/samples/FR-GaAs/felix.inp). The simplest way to construct an input file is to simply run _Felix_ without felix.inp in the working directory. _Felix_ will print a sample one out for you to the screen in the format required.
 
-Otherwise, it is recommended the user copies one of the sample input files, and modifies the values for their intended purpose. In the majority of simulations, only a few parameters should need changing. A description of each of them is given below.
+Otherwise, it is recommended the user copies one of the sample input files and modifies the values. In the majority of simulations, only a few parameters may require changing. A description of each is given below.
 
 (\*) *Indicates variables which generally change for different simulations.*
 
@@ -153,9 +149,9 @@ Step between thicknesses (Angstroms)
 
 **IReflectOut**  
 The number of the reflections to be included in the final image(s)
-
-
-**_The remaining parameters apply to FelixRefine only_**
+  
+  
+**_The remaining parameters apply to FelixRefine only_**  
 
 **IRefineModeFLAG**  
 Variables to refine. There are currently 12 options:  
@@ -204,7 +200,7 @@ Experimental to simulated image fit method:
 
 3 - Masked cross-correlation  
 
-**IImageProcessingFLAG**
+**IImageProcessingFLAG**  
 Apply one of the following operations before correlating the experimental-simulation image set:
 
 1 - Square root all pixels  
@@ -232,19 +228,17 @@ Quit value: Defines the simplex size where the experimental and simulated images
 ***
 ###felix.cif
 
-In order to run a diffraction pattern simulation or refinement, a crystallographic information file (CIF) is required. This provides _Felix_ with the required structural information of the crystal in question.
+In order to run a diffraction pattern simulation or refinement, a crystallographic information file (CIF) is required. This provides _Felix_ with the structural information of the crystal.
 
-Unfortunately, CIF files have no strictly agreed standard. Many of the problems encountered in the output images are caused by a CIF file written outside the general standard _Felix_ expects.  As explained in the Read CIF File section, measures have been taken to negate the effects of a wide range of CIF file formats. It is still on the other hand, the root problem of most simulation difficulties.
+Unfortunately, CIF files have no strictly agreed standard. Some of the problems encountered during simulation are caused by a CIF file written outside the standard _Felix_ expects. Measures have been taken to negate the effects of a wide range of CIF file formats.
 
-**Read CIF File**† also contains a section defining the CIF file parameters _Felix_ uses.
+[Three sample materials](https://github.com/RudoRoemer/Felix/tree/master/samples) have been provided. These are the recommended styles of CIF file for the _Felix_ user.
 
-Three sample files under the folder: /Felix/samples are provided. These are the recommended styles of CIF file for the _Felix_ user.
-
-They were taken from: http://cds.rsc.org/   (Under the ICSD)
+They were taken from the [ICSD](http://cds.rsc.org/)
 ***  
 
 ###felix.hkl (Refine:Required, Sim:Optional Input file)
-In refine mode the user will need to define the reflection(s) output by _Felix_ according to the number of experimental images. This file provides the means to do so. Sim mode will run perfectly without the files existence. It is therefore not provided. If the user requires it for refine mode, an example is given below:
+In refine mode the user will need to define the reflection(s) output by _Felix_ according to the number of experimental images. This file provides the means to do so. Sim mode will run without the files existence. It is therefore not provided in the simulation samples. For refine mode, please see the [sample file](https://github.com/RudoRoemer/Felix/blob/master/samples/FR-GaAs/felix.hkl):
 
 The filename has to be called felix.hkl, and placed in the working directory (in the /samples/Si, samples/GaAs etc. directory when using one of the sample materials)
 
@@ -257,7 +251,9 @@ i.e.
 
 ***
 ##Experimental Images
+For information on the format of the images please see the [FR-GaAs](https://github.com/RudoRoemer/Felix/tree/master/samples/FR-GaAs) sample page/*. They must be in the following format:
 
+felix.hkl.img where hkl are the reflections index (e.g. felix.001.img)
 
 ***
 ##Output
