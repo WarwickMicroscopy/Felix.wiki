@@ -251,7 +251,7 @@ i.e.
 
 ***
 ##Experimental Images
-For information on the format of the images please see the [FR-GaAs](https://github.com/RudoRoemer/Felix/tree/master/samples/FR-GaAs) sample page. They must be in the following format:
+Please see the [FR-GaAs](https://github.com/RudoRoemer/Felix/tree/master/samples/FR-GaAs) sample page. They must be in the following format:
 
 felix.hkl.img  (e.g. felix.010.img)
 
