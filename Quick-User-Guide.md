@@ -238,7 +238,7 @@ They were taken from the [ICSD](http://cds.rsc.org/)
 ***  
 
 ###felix.hkl (Refine:Required, Sim:Optional Input file)
-In refine mode the user will need to define the reflection(s) output by _Felix_ according to the number of experimental images. This file provides the means to do so. Sim mode will run without the files existence. It is therefore not provided in the simulation samples. For refine mode, please see the [sample file](https://github.com/RudoRoemer/Felix/blob/master/samples/FR-GaAs/felix.hkl):
+In refine mode the user will need to define the reflection(s) output by _Felix_ according to the number of experimental images. This file provides the means to do so. Sim mode will run without the files existence. It is therefore not provided in the simulation samples. For refine mode, please see the [sample file](https://github.com/RudoRoemer/Felix/blob/master/samples/FR-GaAs/felix.hkl)
 
 The filename has to be called felix.hkl, and placed in the working directory (in the /samples/Si, samples/GaAs etc. directory when using one of the sample materials)
 
@@ -251,9 +251,9 @@ i.e.
 
 ***
 ##Experimental Images
-For information on the format of the images please see the [FR-GaAs](https://github.com/RudoRoemer/Felix/tree/master/samples/FR-GaAs) sample page/*. They must be in the following format:
+For information on the format of the images please see the [FR-GaAs](https://github.com/RudoRoemer/Felix/tree/master/samples/FR-GaAs) sample page. They must be in the following format:
 
-felix.hkl.img where hkl are the reflections index (e.g. felix.001.img)
+felix.hkl.img  (e.g. felix.010.img)
 
 ***
 ##Output
