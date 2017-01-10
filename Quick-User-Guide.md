@@ -99,7 +99,7 @@ Note: this is the B factor, not U.
 Defines the percentage of absorption applied to the potentials when using the proportional model, this value will be used for all atomic species.
 
 **RConvergenceAngle**
-Defines the convergence angle of the beam (in units of half the minimum g-vector magnitude).  At a value of 1, dics in a CBED pattern will touch at their edges. 
+Defines the convergence angle of the beam (in units of half the minimum g-vector magnitude).  At a value of 1, discs in a CBED pattern will touch at their edges. 
 
 **IIncidentBeamDirection**\*  
 Incident beam direction (Zone axis) expressed in the crystal reference frame in integer Miller indices. A real space vector. Requires square brackets and separation between indices by commas, e.g. [1,1,1]
@@ -155,14 +155,14 @@ Order g-vectors significance according to the following:
 **IContinueFLAG**  
 Choose to continue a previous incomplete refinement  
 0 - New refinement  
-1 - Continue previous refinement
+1 - Continue previous refinement  
 
 
 **ICorrelationFLAG**   
 Experimental to simulated image fit method:                
 0 - Phase Correlation           
-1 - Residual sum of squares (non-functional)
-2 - Normalised cross correlation
+1 - Residual sum of squares (non-functional)  
+2 - Normalised cross correlation  
 3 - Masked cross-correlation  
 
 
