@@ -130,7 +130,7 @@ The number of the reflections to be included in the final image(s)
 
 **IRefineModeFLAG**  
 Variables to refine. There are currently 12 options:  
-A - Structure factors
+A - Structure factors                  
 B - Atomic coordinates  
 C - Occupancies  
 D - Isotropic Debye-Waller factors  
