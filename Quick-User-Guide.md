@@ -159,8 +159,8 @@ Choose to continue a previous incomplete refinement
 
 
 **ICorrelationFLAG**   
-Experimental to simulated image fit method:  
-0 - Phase Correlation  
+Experimental to simulated image fit method:                
+0 - Phase Correlation           
 1 - Residual sum of squares (non-functional)
 2 - Normalised cross correlation
 3 - Masked cross-correlation  
@@ -168,7 +168,7 @@ Experimental to simulated image fit method:
 
 **IImageProcessingFLAG**  
 Apply one of the following operations before correlating the experimental-simulation image set:
-1 - Square root all pixels  
+1 - Square root all pixels                                    
 2 - Natural logarithm of all pixels  
 
 
