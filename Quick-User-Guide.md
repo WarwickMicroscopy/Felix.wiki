@@ -52,15 +52,15 @@ Choose either a circular or square incident beam. Neither setting affects the ph
 1 - Square  
 
 **IHolzFLAG**  
-Choose to limit the simulation to the zeroth order Laue zone.
-0 - No (ZOLZ only, faster)  
+Choose to limit the simulation to the zeroth order Laue zone.                          
+0 - No (ZOLZ only, faster)                                              
 1 - Yes (Includes HOLZ, slower)  
 
 
 **IAbsorbFLAG**  
-Choose to include absorption in the simulation.
-0 - None  
-1 - Proportional Model
+Choose to include absorption in the simulation.                                                           
+0 - None                                                                                                    
+1 - Proportional Model                                                               
 2 - Bird and King Model (note this means that absorption is no longer an independent parameter and is determined by the isotropic Debye-Waller factors). 
 
 
