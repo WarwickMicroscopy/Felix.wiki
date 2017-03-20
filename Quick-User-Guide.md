@@ -142,6 +142,7 @@ I - Absorption
 J - Accelerating voltage  
 K - Scale factor  
 L - Structure factors by the bisection method  
+  
 And one simulation option:  
 S - Simulation only: will output all thicknesses in the specified range rather than the one best fit to experimental data  
 
