@@ -169,6 +169,7 @@ Experimental to simulated image fit method:
 
 **IImageProcessingFLAG**  
 Apply one of the following operations before correlating the experimental-simulation image set:  
+0 - No processing
 1 - Square root all pixels                                    
 2 - Natural logarithm of all pixels  
 
