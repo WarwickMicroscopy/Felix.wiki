@@ -3,6 +3,7 @@ We provide three test examples with the distribution of Felix, see [here](https:
 > felixsim
 > convert -size 539x539 -depth 64 -define quantum:format=floating-point -define quantum:scale=65535.0 -endian lsb GRAY:F-WI-M-T01000-P00539-sampleoutput-highq.bin F-WI-M-T01000-P00539-sampleoutput-highq.jpg
 ```
+The examples containing SHORT in their names should finish in minutes while those with LONG provide high-precision results and runs on a time-scale of hours.
 
 ##Si##
 
