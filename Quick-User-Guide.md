@@ -207,7 +207,7 @@ Unfortunately, CIF files have no strictly agreed standard. Some of the problems 
 
 [Three sample materials](https://github.com/RudoRoemer/Felix/tree/master/samples) have been provided. These are the recommended styles of CIF file for the _Felix_ user.
 
-They were taken from the [ICSD](http://cds.rsc.org/)
+They were taken from the [ICSD](http://cds.rsc.org/).
 ***  
 
 ### felix.hkl (Refine:Required, Sim:Optional Input file)
@@ -224,7 +224,7 @@ i.e.
 
 ***
 ## Experimental Images
-Please see the [FR-GaAs](https://github.com/RudoRoemer/Felix/tree/master/samples/FR-GaAs) sample page. They must be in the following format:
+Please see the [FR-GaAs](https://github.com/RudoRoemer/Felix/tree/master/samples/FR-GaAs) sample page. The file names must be in the following format:
 
 felix.hkl.img  (e.g. felix.010.img)
 
