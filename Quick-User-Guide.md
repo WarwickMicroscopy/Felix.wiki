@@ -1,6 +1,6 @@
 _Felix_ is a Bloch wave simulation/refinement code, specifically for D-LACBED diffraction patterns. Written and compiled using Fortran 95.
 
-##Installation and Compilation
+## Installation and Compilation
 
 * Freely available to download from [Github](https://github.com/RudoRoemer/Felix) or [Linux](http://anorien.csc.warwick.ac.uk/mirrors/OBS/warwick.ac.uk:/Physics:/Felix/)
 
@@ -8,11 +8,11 @@ _Felix_ is a Bloch wave simulation/refinement code, specifically for D-LACBED di
 
 * For more information see the [**Download**](https://github.com/RudoRoemer/Felix/wiki/Download) page
   
-##Input files
+## Input files
 
 _Felix_ requires two separate input files and one optional input file:
   
-###felix.inp  
+### felix.inp  
 _**Only file required to be manually changed**_
 
 This is the main input file. All possible user controlled parameters are initiated here through a 'FLAG' and value system.
@@ -199,7 +199,7 @@ Quit value: Defines the minimum simplex size or improvement per iteration needed
 
 
 ***
-###felix.cif
+### felix.cif
 
 In order to run a diffraction pattern simulation or refinement, a crystallographic information file (CIF) is required. This provides _Felix_ with the structural information of the crystal.
 
@@ -210,7 +210,7 @@ Unfortunately, CIF files have no strictly agreed standard. Some of the problems 
 They were taken from the [ICSD](http://cds.rsc.org/)
 ***  
 
-###felix.hkl (Refine:Required, Sim:Optional Input file)
+### felix.hkl (Refine:Required, Sim:Optional Input file)
 In refine mode the user will need to define the reflection(s) output by _Felix_ according to the number of experimental images. This file provides the means to do so. Sim mode will run without the files existence. It is therefore not provided in the simulation samples. For refine mode, please see the [sample file](https://github.com/RudoRoemer/Felix/blob/master/samples/FR-GaAs/felix.hkl)
 
 The filename has to be called felix.hkl, and placed in the working directory (in the /samples/Si, samples/GaAs etc. directory when using one of the sample materials)
@@ -223,17 +223,17 @@ i.e.
     [0,0,1]	 
 
 ***
-##Experimental Images
+## Experimental Images
 Please see the [FR-GaAs](https://github.com/RudoRoemer/Felix/tree/master/samples/FR-GaAs) sample page. They must be in the following format:
 
 felix.hkl.img  (e.g. felix.010.img)
 
 ***
-##Output
+## Output
  
 _Felix_ outputs a binary image file (montage/individual reflections/amplitude and phase combination) in the working directory (for samples, it is the same directory as the input files). Reflections and amplitude images will be stored in their own directory (which is created in the working directory)  Instructions on how to convert .bin files to an image can be found on the [**Examples**](https://github.com/RudoRoemer/Felix/wiki/Examples) page.
 
-##References
+## References
 1. _Kirkland, E. J., Advanced Computing in Electron Microscopy, New York: Springer, (1998)._  
 2. _Peng, L.-M., Ren, G., Dudarev, S. L. & Whelan, M. J. ActaCryst. A52, 257–276 (1996)._  
 3. _Doyle, P. A. & Turner, P. S. Acta Cryst. A24, 390–397, (1968)._
