@@ -5,19 +5,19 @@ We provide three test examples with the distribution of Felix, see [here](https:
 ```
 The examples containing SHORT in their names should finish in minutes while those with LONG provide high-precision results and runs on a time-scale of hours.
 
-##Si##
+## Si
 
 The following output is produced from the input file [felix.inp](https://github.com/RudoRoemer/Felix/blob/master/samples/Si/felix.inp).
 
 ![felixsim example: Si](http://www2.warwick.ac.uk/fac/sci/physics/research/theory/research/disqs/projects/si-t01000-p00539-sampleimage-highq.jpg)
 
-##GaAs##
+## GaAs
 
 The following output is produced from the input file [felix.inp](https://github.com/RudoRoemer/Felix/blob/master/samples/GaAs/felix.inp).
 
 ![felixsim example: GaAs](http://www2.warwick.ac.uk/fac/sci/physics/research/theory/research/disqs/projects/gaas-t01000-p00539-sampleimage-highq.jpg)
 
-##NaBiTiO3##
+## NaBiTiO3
 
 The following output is produced from the input file [felix.inp](https://github.com/RudoRoemer/Felix/blob/master/samples/NaBiTiO3/felix.inp).
 
